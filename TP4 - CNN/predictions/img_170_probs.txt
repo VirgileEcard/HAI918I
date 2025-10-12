@@ -1,0 +1,5 @@
+Image 170 - Probabilites par classe:
+Classe 0 : 0.410525
+Classe 1 : 0.589475
+
+Classe predite : 1

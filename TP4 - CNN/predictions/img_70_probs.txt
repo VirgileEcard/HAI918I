@@ -1,0 +1,5 @@
+Image 70 - Probabilites par classe:
+Classe 0 : 0.480683
+Classe 1 : 0.519317
+
+Classe predite : 1

@@ -1,0 +1,5 @@
+Image 80 - Probabilites par classe:
+Classe 0 : 0.413093
+Classe 1 : 0.586907
+
+Classe predite : 1

@@ -1,0 +1,5 @@
+Image 72 - Probabilites par classe:
+Classe 0 : 0.510053
+Classe 1 : 0.489947
+
+Classe predite : 0

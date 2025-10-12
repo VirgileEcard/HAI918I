@@ -1,0 +1,5 @@
+Image 51 - Probabilites par classe:
+Classe 0 : 0.530811
+Classe 1 : 0.469189
+
+Classe predite : 0

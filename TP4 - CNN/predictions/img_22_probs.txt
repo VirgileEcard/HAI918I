@@ -1,0 +1,5 @@
+Image 22 - Probabilites par classe:
+Classe 0 : 0.475588
+Classe 1 : 0.524412
+
+Classe predite : 1

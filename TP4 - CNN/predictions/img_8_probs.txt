@@ -1,0 +1,5 @@
+Image 8 - Probabilites par classe:
+Classe 0 : 0.530771
+Classe 1 : 0.469229
+
+Classe predite : 0

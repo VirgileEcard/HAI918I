@@ -1,0 +1,5 @@
+Image 49 - Probabilites par classe:
+Classe 0 : 0.460736
+Classe 1 : 0.539264
+
+Classe predite : 1

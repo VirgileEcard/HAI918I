@@ -1,0 +1,5 @@
+Image 33 - Probabilites par classe:
+Classe 0 : 0.569128
+Classe 1 : 0.430872
+
+Classe predite : 0

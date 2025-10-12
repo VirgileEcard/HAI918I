@@ -1,0 +1,5 @@
+Image 183 - Probabilites par classe:
+Classe 0 : 0.550578
+Classe 1 : 0.449422
+
+Classe predite : 0

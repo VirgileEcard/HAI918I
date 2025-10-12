@@ -1,0 +1,5 @@
+Image 29 - Probabilites par classe:
+Classe 0 : 0.42046
+Classe 1 : 0.57954
+
+Classe predite : 1

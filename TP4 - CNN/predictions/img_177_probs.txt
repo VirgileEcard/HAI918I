@@ -1,0 +1,5 @@
+Image 177 - Probabilites par classe:
+Classe 0 : 0.528575
+Classe 1 : 0.471425
+
+Classe predite : 0

@@ -1,0 +1,5 @@
+Image 82 - Probabilites par classe:
+Classe 0 : 0.45384
+Classe 1 : 0.54616
+
+Classe predite : 1

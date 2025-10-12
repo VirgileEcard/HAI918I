@@ -1,0 +1,5 @@
+Image 143 - Probabilites par classe:
+Classe 0 : 0.490798
+Classe 1 : 0.509202
+
+Classe predite : 1

@@ -1,0 +1,5 @@
+Image 111 - Probabilites par classe:
+Classe 0 : 0.468219
+Classe 1 : 0.531781
+
+Classe predite : 1

@@ -1,0 +1,5 @@
+Image 35 - Probabilites par classe:
+Classe 0 : 0.367145
+Classe 1 : 0.632855
+
+Classe predite : 1

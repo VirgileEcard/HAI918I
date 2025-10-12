@@ -1,0 +1,5 @@
+Image 75 - Probabilites par classe:
+Classe 0 : 0.468622
+Classe 1 : 0.531378
+
+Classe predite : 1

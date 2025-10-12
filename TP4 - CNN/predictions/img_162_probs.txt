@@ -1,0 +1,5 @@
+Image 162 - Probabilites par classe:
+Classe 0 : 0.53244
+Classe 1 : 0.46756
+
+Classe predite : 0

@@ -1,0 +1,5 @@
+Image 21 - Probabilites par classe:
+Classe 0 : 0.427685
+Classe 1 : 0.572315
+
+Classe predite : 1

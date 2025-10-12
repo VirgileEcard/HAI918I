@@ -1,0 +1,5 @@
+Image 127 - Probabilites par classe:
+Classe 0 : 0.501666
+Classe 1 : 0.498334
+
+Classe predite : 0

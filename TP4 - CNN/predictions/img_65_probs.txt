@@ -1,0 +1,5 @@
+Image 65 - Probabilites par classe:
+Classe 0 : 0.441708
+Classe 1 : 0.558292
+
+Classe predite : 1

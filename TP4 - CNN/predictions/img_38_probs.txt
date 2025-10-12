@@ -1,0 +1,5 @@
+Image 38 - Probabilites par classe:
+Classe 0 : 0.442376
+Classe 1 : 0.557624
+
+Classe predite : 1

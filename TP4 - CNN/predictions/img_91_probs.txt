@@ -1,0 +1,5 @@
+Image 91 - Probabilites par classe:
+Classe 0 : 0.508302
+Classe 1 : 0.491698
+
+Classe predite : 0

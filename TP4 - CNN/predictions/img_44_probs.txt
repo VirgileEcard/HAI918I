@@ -1,0 +1,5 @@
+Image 44 - Probabilites par classe:
+Classe 0 : 0.577037
+Classe 1 : 0.422963
+
+Classe predite : 0
